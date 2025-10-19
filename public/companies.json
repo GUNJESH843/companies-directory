@@ -1,0 +1,4002 @@
+[
+  {
+    "id": 1,
+    "name": "Surveillance Analytics",
+    "industry": "Quantum Computing",
+    "location": "Ahmedabad, India",
+    "employees": 1661,
+    "founded": 2024
+  },
+  {
+    "id": 2,
+    "name": "Royal Link",
+    "industry": "Insurance",
+    "location": "Coimbatore, India",
+    "employees": 81,
+    "founded": 2006
+  },
+  {
+    "id": 3,
+    "name": "Tech AR/VR",
+    "industry": "Machine Learning",
+    "location": "Pune, India",
+    "employees": 460,
+    "founded": 2014
+  },
+  {
+    "id": 4,
+    "name": "Super Studio",
+    "industry": "Food Processing",
+    "location": "Jaipur, India",
+    "employees": 1533,
+    "founded": 2020
+  },
+  {
+    "id": 5,
+    "name": "Hospitality Partners",
+    "industry": "Surveillance",
+    "location": "Visakhapatnam, India",
+    "employees": 1877,
+    "founded": 2022
+  },
+  {
+    "id": 6,
+    "name": "QuantumBase",
+    "industry": "Software",
+    "location": "Thiruvananthapuram, India",
+    "employees": 546,
+    "founded": 2011
+  },
+  {
+    "id": 7,
+    "name": "Core Security",
+    "industry": "Aviation",
+    "location": "Visakhapatnam, India",
+    "employees": 1553,
+    "founded": 2011
+  },
+  {
+    "id": 8,
+    "name": "True Web3",
+    "industry": "Machine Learning",
+    "location": "Ahmedabad, India",
+    "employees": 48,
+    "founded": 2015
+  },
+  {
+    "id": 9,
+    "name": "Grand Digital",
+    "industry": "Waste Management",
+    "location": "Bhopal, India",
+    "employees": 147,
+    "founded": 2010
+  },
+  {
+    "id": 10,
+    "name": "Rapid Event",
+    "industry": "Entertainment",
+    "location": "Lucknow, India",
+    "employees": 194,
+    "founded": 2013
+  },
+  {
+    "id": 11,
+    "name": "Ultra Sphere",
+    "industry": "E-learning",
+    "location": "Chennai, India",
+    "employees": 208,
+    "founded": 2020
+  },
+  {
+    "id": 12,
+    "name": "CodeAssociates",
+    "industry": "Semiconductors",
+    "location": "Jaipur, India",
+    "employees": 1664,
+    "founded": 2008
+  },
+  {
+    "id": 13,
+    "name": "Biotech Systems",
+    "industry": "Real Estate",
+    "location": "Jaipur, India",
+    "employees": 835,
+    "founded": 2019
+  },
+  {
+    "id": 14,
+    "name": "DirectAssociates",
+    "industry": "E-commerce",
+    "location": "Mumbai, India",
+    "employees": 358,
+    "founded": 2017
+  },
+  {
+    "id": 15,
+    "name": "Ultra Environmental",
+    "industry": "Smart Home",
+    "location": "Thiruvananthapuram, India",
+    "employees": 129,
+    "founded": 2024
+  },
+  {
+    "id": 16,
+    "name": "Perfect Portal",
+    "industry": "Web3",
+    "location": "Chennai, India",
+    "employees": 699,
+    "founded": 2012
+  },
+  {
+    "id": 17,
+    "name": "Max Group",
+    "industry": "Insurance",
+    "location": "Pune, India",
+    "employees": 75,
+    "founded": 2023
+  },
+  {
+    "id": 18,
+    "name": "HyperSolutions",
+    "industry": "HR Tech",
+    "location": "Mangaluru, India",
+    "employees": 226,
+    "founded": 2007
+  },
+  {
+    "id": 19,
+    "name": "Core Music",
+    "industry": "Event Management",
+    "location": "Bhubaneswar, India",
+    "employees": 38,
+    "founded": 2014
+  },
+  {
+    "id": 20,
+    "name": "Pro Services",
+    "industry": "Food Delivery",
+    "location": "Chennai, India",
+    "employees": 172,
+    "founded": 2008
+  },
+  {
+    "id": 21,
+    "name": "Fast Veterinary",
+    "industry": "Online Education",
+    "location": "Vadodara, India",
+    "employees": 334,
+    "founded": 2007
+  },
+  {
+    "id": 22,
+    "name": "Super Ventures",
+    "industry": "HealthTech",
+    "location": "Mumbai, India",
+    "employees": 1183,
+    "founded": 2020
+  },
+  {
+    "id": 23,
+    "name": "MakeOnline",
+    "industry": "Online Education",
+    "location": "Chennai, India",
+    "employees": 896,
+    "founded": 2012
+  },
+  {
+    "id": 24,
+    "name": "WebBridge",
+    "industry": "Supply Chain",
+    "location": "Coimbatore, India",
+    "employees": 28,
+    "founded": 2022
+  },
+  {
+    "id": 25,
+    "name": "FutureSystems",
+    "industry": "Automotive",
+    "location": "Thiruvananthapuram, India",
+    "employees": 918,
+    "founded": 2007
+  },
+  {
+    "id": 26,
+    "name": "NextEnterprises",
+    "industry": "Biotech",
+    "location": "Noida, India",
+    "employees": 336,
+    "founded": 2012
+  },
+  {
+    "id": 27,
+    "name": "CodeBridge",
+    "industry": "E-commerce",
+    "location": "Lucknow, India",
+    "employees": 101,
+    "founded": 2011
+  },
+  {
+    "id": 28,
+    "name": "NetCenter",
+    "industry": "RegTech",
+    "location": "Coimbatore, India",
+    "employees": 1780,
+    "founded": 2009
+  },
+  {
+    "id": 29,
+    "name": "Food Hub",
+    "industry": "Banking",
+    "location": "Indore, India",
+    "employees": 569,
+    "founded": 2019
+  },
+  {
+    "id": 30,
+    "name": "Expert Sphere",
+    "industry": "Digital Marketing",
+    "location": "Surat, India",
+    "employees": 1786,
+    "founded": 2022
+  },
+  {
+    "id": 31,
+    "name": "AlphaPlace",
+    "industry": "Sports Tech",
+    "location": "Pune, India",
+    "employees": 1886,
+    "founded": 2022
+  },
+  {
+    "id": 32,
+    "name": "Cloud Partners",
+    "industry": "Recruitment",
+    "location": "Pune, India",
+    "employees": 402,
+    "founded": 2008
+  },
+  {
+    "id": 33,
+    "name": "E-commerce Industries",
+    "industry": "Blockchain",
+    "location": "Surat, India",
+    "employees": 1186,
+    "founded": 2009
+  },
+  {
+    "id": 34,
+    "name": "RapidDynamics",
+    "industry": "AR/VR",
+    "location": "Hyderabad, India",
+    "employees": 1362,
+    "founded": 2011
+  },
+  {
+    "id": 35,
+    "name": "Plus Hub",
+    "industry": "SaaS",
+    "location": "Lucknow, India",
+    "employees": 1527,
+    "founded": 2015
+  },
+  {
+    "id": 36,
+    "name": "Data Dynamics",
+    "industry": "Aerospace",
+    "location": "Bhubaneswar, India",
+    "employees": 1502,
+    "founded": 2013
+  },
+  {
+    "id": 37,
+    "name": "Fast Partners",
+    "industry": "Data Science",
+    "location": "Lucknow, India",
+    "employees": 85,
+    "founded": 2007
+  },
+  {
+    "id": 38,
+    "name": "Streaming Place",
+    "industry": "Digital Marketing",
+    "location": "Indore, India",
+    "employees": 147,
+    "founded": 2007
+  },
+  {
+    "id": 39,
+    "name": "Root Real",
+    "industry": "Data Science",
+    "location": "Chandigarh, India",
+    "employees": 38,
+    "founded": 2008
+  },
+  {
+    "id": 40,
+    "name": "CraftGroup",
+    "industry": "Drones",
+    "location": "Noida, India",
+    "employees": 750,
+    "founded": 2005
+  },
+  {
+    "id": 41,
+    "name": "Nanotechnology Center",
+    "industry": "Animal Care",
+    "location": "Mangaluru, India",
+    "employees": 158,
+    "founded": 2017
+  },
+  {
+    "id": 42,
+    "name": "BuildDynamics",
+    "industry": "Cloud Computing",
+    "location": "Kochi, India",
+    "employees": 1813,
+    "founded": 2008
+  },
+  {
+    "id": 43,
+    "name": "GlobalSpace",
+    "industry": "Artificial Intelligence",
+    "location": "Hyderabad, India",
+    "employees": 516,
+    "founded": 2022
+  },
+  {
+    "id": 44,
+    "name": "Real Fashion",
+    "industry": "Quantum Computing",
+    "location": "Chennai, India",
+    "employees": 2170,
+    "founded": 2018
+  },
+  {
+    "id": 45,
+    "name": "Retail Place",
+    "industry": "Software",
+    "location": "Noida, India",
+    "employees": 1619,
+    "founded": 2010
+  },
+  {
+    "id": 46,
+    "name": "CloudHub",
+    "industry": "Gaming",
+    "location": "Mangaluru, India",
+    "employees": 258,
+    "founded": 2011
+  },
+  {
+    "id": 47,
+    "name": "SuperZone",
+    "industry": "Film Production",
+    "location": "Visakhapatnam, India",
+    "employees": 287,
+    "founded": 2020
+  },
+  {
+    "id": 48,
+    "name": "CoreDynamics",
+    "industry": "Fashion",
+    "location": "Jaipur, India",
+    "employees": 215,
+    "founded": 2011
+  },
+  {
+    "id": 49,
+    "name": "MakeEnterprises",
+    "industry": "Industrial Automation",
+    "location": "Kolkata, India",
+    "employees": 112,
+    "founded": 2021
+  },
+  {
+    "id": 50,
+    "name": "Fast Sports",
+    "industry": "Sports Tech",
+    "location": "Pune, India",
+    "employees": 158,
+    "founded": 2014
+  },
+  {
+    "id": 51,
+    "name": "Swift Logistics",
+    "industry": "Advertising",
+    "location": "Pune, India",
+    "employees": 634,
+    "founded": 2011
+  },
+  {
+    "id": 52,
+    "name": "TechStudio",
+    "industry": "AR/VR",
+    "location": "Bengaluru, India",
+    "employees": 1177,
+    "founded": 2010
+  },
+  {
+    "id": 53,
+    "name": "WebHub",
+    "industry": "Healthcare",
+    "location": "Ahmedabad, India",
+    "employees": 35,
+    "founded": 2018
+  },
+  {
+    "id": 54,
+    "name": "Peak Smart",
+    "industry": "Recruitment",
+    "location": "Mangaluru, India",
+    "employees": 279,
+    "founded": 2017
+  },
+  {
+    "id": 55,
+    "name": "Future Veterinary",
+    "industry": "Security Systems",
+    "location": "Dehradun, India",
+    "employees": 459,
+    "founded": 2024
+  },
+  {
+    "id": 56,
+    "name": "Animation Online",
+    "industry": "Construction",
+    "location": "Delhi, India",
+    "employees": 1160,
+    "founded": 2010
+  },
+  {
+    "id": 57,
+    "name": "SaaS Link",
+    "industry": "Aerospace",
+    "location": "Visakhapatnam, India",
+    "employees": 1282,
+    "founded": 2013
+  },
+  {
+    "id": 58,
+    "name": "Mega Associates",
+    "industry": "Veterinary",
+    "location": "Pune, India",
+    "employees": 67,
+    "founded": 2019
+  },
+  {
+    "id": 59,
+    "name": "Ultra Agriculture",
+    "industry": "Web3",
+    "location": "Surat, India",
+    "employees": 633,
+    "founded": 2013
+  },
+  {
+    "id": 60,
+    "name": "Aerospace Center",
+    "industry": "Medical Devices",
+    "location": "Noida, India",
+    "employees": 110,
+    "founded": 2011
+  },
+  {
+    "id": 61,
+    "name": "Machine Way",
+    "industry": "RegTech",
+    "location": "Coimbatore, India",
+    "employees": 1528,
+    "founded": 2022
+  },
+  {
+    "id": 62,
+    "name": "IoT Technologies",
+    "industry": "E-learning",
+    "location": "Guwahati, India",
+    "employees": 1587,
+    "founded": 2009
+  },
+  {
+    "id": 63,
+    "name": "Create Veterinary",
+    "industry": "Fashion",
+    "location": "Jaipur, India",
+    "employees": 449,
+    "founded": 2013
+  },
+  {
+    "id": 64,
+    "name": "Insurance Network",
+    "industry": "Gaming",
+    "location": "Surat, India",
+    "employees": 267,
+    "founded": 2021
+  },
+  {
+    "id": 65,
+    "name": "Music Link",
+    "industry": "Recycling",
+    "location": "Chennai, India",
+    "employees": 152,
+    "founded": 2013
+  },
+  {
+    "id": 66,
+    "name": "Top Zone",
+    "industry": "Web3",
+    "location": "Nagpur, India",
+    "employees": 37,
+    "founded": 2017
+  },
+  {
+    "id": 67,
+    "name": "Plus Network",
+    "industry": "Veterinary",
+    "location": "Chandigarh, India",
+    "employees": 33,
+    "founded": 2006
+  },
+  {
+    "id": 68,
+    "name": "GammaStudio",
+    "industry": "Banking",
+    "location": "Mangaluru, India",
+    "employees": 1407,
+    "founded": 2010
+  },
+  {
+    "id": 69,
+    "name": "EdTech Online",
+    "industry": "PropTech",
+    "location": "Dehradun, India",
+    "employees": 1986,
+    "founded": 2022
+  },
+  {
+    "id": 70,
+    "name": "Ultra Innovations",
+    "industry": "Cybersecurity",
+    "location": "Gurugram, India",
+    "employees": 84,
+    "founded": 2009
+  },
+  {
+    "id": 71,
+    "name": "Digital Corp",
+    "industry": "Entertainment",
+    "location": "Lucknow, India",
+    "employees": 112,
+    "founded": 2022
+  },
+  {
+    "id": 72,
+    "name": "Core Textiles",
+    "industry": "Design",
+    "location": "Mumbai, India",
+    "employees": 27,
+    "founded": 2014
+  },
+  {
+    "id": 73,
+    "name": "Innovate E-commerce",
+    "industry": "Security Systems",
+    "location": "Chandigarh, India",
+    "employees": 453,
+    "founded": 2006
+  },
+  {
+    "id": 74,
+    "name": "Retail Enterprises",
+    "industry": "Surveillance",
+    "location": "Vadodara, India",
+    "employees": 744,
+    "founded": 2015
+  },
+  {
+    "id": 75,
+    "name": "AppAnalytics",
+    "industry": "EdTech",
+    "location": "Jaipur, India",
+    "employees": 794,
+    "founded": 2007
+  },
+  {
+    "id": 76,
+    "name": "Hyper Labs",
+    "industry": "Sports Tech",
+    "location": "Coimbatore, India",
+    "employees": 1091,
+    "founded": 2018
+  },
+  {
+    "id": 77,
+    "name": "Bold Network",
+    "industry": "Cybersecurity",
+    "location": "Pune, India",
+    "employees": 397,
+    "founded": 2016
+  },
+  {
+    "id": 78,
+    "name": "PrimeEnterprises",
+    "industry": "Retail Tech",
+    "location": "Mysuru, India",
+    "employees": 43,
+    "founded": 2007
+  },
+  {
+    "id": 79,
+    "name": "Cyber Aerospace",
+    "industry": "Nanotechnology",
+    "location": "Indore, India",
+    "employees": 1037,
+    "founded": 2010
+  },
+  {
+    "id": 80,
+    "name": "Max Online",
+    "industry": "EdTech",
+    "location": "Kolkata, India",
+    "employees": 270,
+    "founded": 2021
+  },
+  {
+    "id": 81,
+    "name": "Pro Path",
+    "industry": "Surveillance",
+    "location": "Guwahati, India",
+    "employees": 1194,
+    "founded": 2011
+  },
+  {
+    "id": 82,
+    "name": "Banking Associates",
+    "industry": "Construction",
+    "location": "Coimbatore, India",
+    "employees": 1148,
+    "founded": 2006
+  },
+  {
+    "id": 83,
+    "name": "Quick Banking",
+    "industry": "RegTech",
+    "location": "Visakhapatnam, India",
+    "employees": 1076,
+    "founded": 2005
+  },
+  {
+    "id": 84,
+    "name": "VisionSpace",
+    "industry": "PropTech",
+    "location": "Gurugram, India",
+    "employees": 991,
+    "founded": 2018
+  },
+  {
+    "id": 85,
+    "name": "Pure Software",
+    "industry": "Voice Technology",
+    "location": "Gurugram, India",
+    "employees": 367,
+    "founded": 2014
+  },
+  {
+    "id": 86,
+    "name": "PureConsulting",
+    "industry": "Textiles",
+    "location": "Jaipur, India",
+    "employees": 24,
+    "founded": 2016
+  },
+  {
+    "id": 87,
+    "name": "Consulting Network",
+    "industry": "HealthTech",
+    "location": "Indore, India",
+    "employees": 120,
+    "founded": 2008
+  },
+  {
+    "id": 88,
+    "name": "Code Food",
+    "industry": "Pet Tech",
+    "location": "Bhubaneswar, India",
+    "employees": 777,
+    "founded": 2016
+  },
+  {
+    "id": 89,
+    "name": "Insurance Point",
+    "industry": "Real Estate",
+    "location": "Delhi, India",
+    "employees": 1005,
+    "founded": 2018
+  },
+  {
+    "id": 90,
+    "name": "Best Labs",
+    "industry": "Machine Learning",
+    "location": "Pune, India",
+    "employees": 693,
+    "founded": 2024
+  },
+  {
+    "id": 91,
+    "name": "Consulting Core",
+    "industry": "Retail Tech",
+    "location": "Bhopal, India",
+    "employees": 182,
+    "founded": 2016
+  },
+  {
+    "id": 92,
+    "name": "Build Streaming",
+    "industry": "Healthcare",
+    "location": "Goa, India",
+    "employees": 61,
+    "founded": 2014
+  },
+  {
+    "id": 93,
+    "name": "Omega EdTech",
+    "industry": "CleanTech",
+    "location": "Mumbai, India",
+    "employees": 84,
+    "founded": 2018
+  },
+  {
+    "id": 94,
+    "name": "AppSystems",
+    "industry": "SaaS",
+    "location": "Mysuru, India",
+    "employees": 220,
+    "founded": 2019
+  },
+  {
+    "id": 95,
+    "name": "Robotics Technologies",
+    "industry": "Agriculture",
+    "location": "Jaipur, India",
+    "employees": 868,
+    "founded": 2017
+  },
+  {
+    "id": 96,
+    "name": "VertexVentures",
+    "industry": "SaaS",
+    "location": "Thiruvananthapuram, India",
+    "employees": 837,
+    "founded": 2014
+  },
+  {
+    "id": 97,
+    "name": "Expert Point",
+    "industry": "Recycling",
+    "location": "Delhi, India",
+    "employees": 214,
+    "founded": 2018
+  },
+  {
+    "id": 98,
+    "name": "Compliance Services",
+    "industry": "Renewable Energy",
+    "location": "Gurugram, India",
+    "employees": 70,
+    "founded": 2012
+  },
+  {
+    "id": 99,
+    "name": "InnovateLink",
+    "industry": "Metaverse",
+    "location": "Noida, India",
+    "employees": 56,
+    "founded": 2009
+  },
+  {
+    "id": 100,
+    "name": "Hyper Corp",
+    "industry": "Renewable Energy",
+    "location": "Noida, India",
+    "employees": 1193,
+    "founded": 2017
+  },
+  {
+    "id": 101,
+    "name": "Pro Platform",
+    "industry": "Logistics",
+    "location": "Indore, India",
+    "employees": 1118,
+    "founded": 2024
+  },
+  {
+    "id": 102,
+    "name": "SwiftDynamics",
+    "industry": "Consulting",
+    "location": "Bengaluru, India",
+    "employees": 758,
+    "founded": 2016
+  },
+  {
+    "id": 103,
+    "name": "Retail Associates",
+    "industry": "Film Production",
+    "location": "Lucknow, India",
+    "employees": 50,
+    "founded": 2014
+  },
+  {
+    "id": 104,
+    "name": "CoreConnect",
+    "industry": "Banking",
+    "location": "Chandigarh, India",
+    "employees": 198,
+    "founded": 2016
+  },
+  {
+    "id": 105,
+    "name": "Mega Industries",
+    "industry": "Pharmaceuticals",
+    "location": "Ahmedabad, India",
+    "employees": 1872,
+    "founded": 2019
+  },
+  {
+    "id": 106,
+    "name": "Cyber Renewable",
+    "industry": "HR Tech",
+    "location": "Chandigarh, India",
+    "employees": 21,
+    "founded": 2016
+  },
+  {
+    "id": 107,
+    "name": "Web Drones",
+    "industry": "Banking",
+    "location": "Dehradun, India",
+    "employees": 596,
+    "founded": 2016
+  },
+  {
+    "id": 108,
+    "name": "Noble Ventures",
+    "industry": "Textiles",
+    "location": "Visakhapatnam, India",
+    "employees": 1617,
+    "founded": 2015
+  },
+  {
+    "id": 109,
+    "name": "Beta Blockchain",
+    "industry": "Quantum Computing",
+    "location": "Vadodara, India",
+    "employees": 418,
+    "founded": 2005
+  },
+  {
+    "id": 110,
+    "name": "Peak Foundation",
+    "industry": "Logistics",
+    "location": "Jaipur, India",
+    "employees": 419,
+    "founded": 2012
+  },
+  {
+    "id": 111,
+    "name": "Bright Portal",
+    "industry": "Web3",
+    "location": "Delhi, India",
+    "employees": 952,
+    "founded": 2006
+  },
+  {
+    "id": 112,
+    "name": "Grand Way",
+    "industry": "Blockchain",
+    "location": "Lucknow, India",
+    "employees": 197,
+    "founded": 2008
+  },
+  {
+    "id": 113,
+    "name": "Root Fashion",
+    "industry": "Transportation",
+    "location": "Vadodara, India",
+    "employees": 486,
+    "founded": 2020
+  },
+  {
+    "id": 114,
+    "name": "DataDynamics",
+    "industry": "Online Education",
+    "location": "Goa, India",
+    "employees": 1300,
+    "founded": 2014
+  },
+  {
+    "id": 115,
+    "name": "Next Retail",
+    "industry": "Smart Home",
+    "location": "Chandigarh, India",
+    "employees": 285,
+    "founded": 2018
+  },
+  {
+    "id": 116,
+    "name": "Mega Zone",
+    "industry": "Solar Energy",
+    "location": "Lucknow, India",
+    "employees": 262,
+    "founded": 2016
+  },
+  {
+    "id": 117,
+    "name": "NetSpace",
+    "industry": "Food Processing",
+    "location": "Kochi, India",
+    "employees": 1371,
+    "founded": 2006
+  },
+  {
+    "id": 118,
+    "name": "NetPartners",
+    "industry": "HR Tech",
+    "location": "Mangaluru, India",
+    "employees": 743,
+    "founded": 2013
+  },
+  {
+    "id": 119,
+    "name": "Omega E-learning",
+    "industry": "CleanTech",
+    "location": "Ahmedabad, India",
+    "employees": 661,
+    "founded": 2008
+  },
+  {
+    "id": 120,
+    "name": "Fast Systems",
+    "industry": "Nanotechnology",
+    "location": "Indore, India",
+    "employees": 165,
+    "founded": 2017
+  },
+  {
+    "id": 121,
+    "name": "RapidIndustries",
+    "industry": "Aviation",
+    "location": "Mysuru, India",
+    "employees": 281,
+    "founded": 2024
+  },
+  {
+    "id": 122,
+    "name": "RealInnovations",
+    "industry": "Entertainment",
+    "location": "Vadodara, India",
+    "employees": 466,
+    "founded": 2012
+  },
+  {
+    "id": 123,
+    "name": "True Cloud",
+    "industry": "Gaming",
+    "location": "Lucknow, India",
+    "employees": 732,
+    "founded": 2017
+  },
+  {
+    "id": 124,
+    "name": "Perfect Online",
+    "industry": "Smart Home",
+    "location": "Delhi, India",
+    "employees": 552,
+    "founded": 2023
+  },
+  {
+    "id": 125,
+    "name": "Delta Quantum",
+    "industry": "Travel & Tourism",
+    "location": "Vadodara, India",
+    "employees": 130,
+    "founded": 2009
+  },
+  {
+    "id": 126,
+    "name": "CloudAssociates",
+    "industry": "Robotics",
+    "location": "Thiruvananthapuram, India",
+    "employees": 758,
+    "founded": 2018
+  },
+  {
+    "id": 127,
+    "name": "Cybersecurity Ventures",
+    "industry": "E-learning",
+    "location": "Kolkata, India",
+    "employees": 667,
+    "founded": 2017
+  },
+  {
+    "id": 128,
+    "name": "Grand Link",
+    "industry": "Fitness & Wellness",
+    "location": "Mysuru, India",
+    "employees": 1775,
+    "founded": 2006
+  },
+  {
+    "id": 129,
+    "name": "Fast Hospitality",
+    "industry": "RegTech",
+    "location": "Bengaluru, India",
+    "employees": 226,
+    "founded": 2009
+  },
+  {
+    "id": 130,
+    "name": "Expert Base",
+    "industry": "Transportation",
+    "location": "Mysuru, India",
+    "employees": 1024,
+    "founded": 2017
+  },
+  {
+    "id": 131,
+    "name": "Pure EdTech",
+    "industry": "EdTech",
+    "location": "Kolkata, India",
+    "employees": 53,
+    "founded": 2007
+  },
+  {
+    "id": 132,
+    "name": "FutureTechnologies",
+    "industry": "HealthTech",
+    "location": "Bengaluru, India",
+    "employees": 1024,
+    "founded": 2006
+  },
+  {
+    "id": 133,
+    "name": "Machine Analytics",
+    "industry": "Medical Devices",
+    "location": "Pune, India",
+    "employees": 172,
+    "founded": 2008
+  },
+  {
+    "id": 134,
+    "name": "CraftLabs",
+    "industry": "Robotics",
+    "location": "Noida, India",
+    "employees": 1431,
+    "founded": 2019
+  },
+  {
+    "id": 135,
+    "name": "Pure Core",
+    "industry": "CleanTech",
+    "location": "Bhubaneswar, India",
+    "employees": 863,
+    "founded": 2012
+  },
+  {
+    "id": 136,
+    "name": "Banking Zone",
+    "industry": "Online Education",
+    "location": "Dehradun, India",
+    "employees": 185,
+    "founded": 2015
+  },
+  {
+    "id": 137,
+    "name": "Quick Real",
+    "industry": "5G Technology",
+    "location": "Visakhapatnam, India",
+    "employees": 223,
+    "founded": 2022
+  },
+  {
+    "id": 138,
+    "name": "Make AR/VR",
+    "industry": "Warehousing",
+    "location": "Dehradun, India",
+    "employees": 1055,
+    "founded": 2024
+  },
+  {
+    "id": 139,
+    "name": "Soft Machine",
+    "industry": "Solar Energy",
+    "location": "Noida, India",
+    "employees": 1106,
+    "founded": 2008
+  },
+  {
+    "id": 140,
+    "name": "SmartFoundation",
+    "industry": "Film Production",
+    "location": "Bhubaneswar, India",
+    "employees": 410,
+    "founded": 2023
+  },
+  {
+    "id": 141,
+    "name": "Future Fitness",
+    "industry": "Web3",
+    "location": "Mysuru, India",
+    "employees": 1102,
+    "founded": 2005
+  },
+  {
+    "id": 142,
+    "name": "InfiniteConsulting",
+    "industry": "Streaming",
+    "location": "Nagpur, India",
+    "employees": 263,
+    "founded": 2016
+  },
+  {
+    "id": 143,
+    "name": "Web3 Studio",
+    "industry": "Pet Tech",
+    "location": "Coimbatore, India",
+    "employees": 394,
+    "founded": 2007
+  },
+  {
+    "id": 144,
+    "name": "Beta Digital",
+    "industry": "Design",
+    "location": "Surat, India",
+    "employees": 305,
+    "founded": 2016
+  },
+  {
+    "id": 145,
+    "name": "Max Connect",
+    "industry": "Industrial Automation",
+    "location": "Hyderabad, India",
+    "employees": 1025,
+    "founded": 2013
+  },
+  {
+    "id": 146,
+    "name": "TechPortal",
+    "industry": "Data Science",
+    "location": "Kolkata, India",
+    "employees": 49,
+    "founded": 2019
+  },
+  {
+    "id": 147,
+    "name": "Voice Platform",
+    "industry": "HR Tech",
+    "location": "Goa, India",
+    "employees": 1245,
+    "founded": 2011
+  },
+  {
+    "id": 148,
+    "name": "NovaSolutions",
+    "industry": "Advertising",
+    "location": "Bengaluru, India",
+    "employees": 75,
+    "founded": 2014
+  },
+  {
+    "id": 149,
+    "name": "DataCore",
+    "industry": "Banking",
+    "location": "Bhubaneswar, India",
+    "employees": 23,
+    "founded": 2023
+  },
+  {
+    "id": 150,
+    "name": "Apex Automotive",
+    "industry": "Film Production",
+    "location": "Nagpur, India",
+    "employees": 1839,
+    "founded": 2011
+  },
+  {
+    "id": 151,
+    "name": "Noble Link",
+    "industry": "CleanTech",
+    "location": "Nagpur, India",
+    "employees": 250,
+    "founded": 2005
+  },
+  {
+    "id": 152,
+    "name": "Plus Link",
+    "industry": "Warehousing",
+    "location": "Vadodara, India",
+    "employees": 253,
+    "founded": 2008
+  },
+  {
+    "id": 153,
+    "name": "Smart Online",
+    "industry": "E-commerce",
+    "location": "Jaipur, India",
+    "employees": 985,
+    "founded": 2008
+  },
+  {
+    "id": 154,
+    "name": "VisionNetwork",
+    "industry": "Medical Devices",
+    "location": "Pune, India",
+    "employees": 780,
+    "founded": 2010
+  },
+  {
+    "id": 155,
+    "name": "Textiles Link",
+    "industry": "Web3",
+    "location": "Chennai, India",
+    "employees": 1023,
+    "founded": 2011
+  },
+  {
+    "id": 156,
+    "name": "Compliance Associates",
+    "industry": "5G Technology",
+    "location": "Ahmedabad, India",
+    "employees": 331,
+    "founded": 2006
+  },
+  {
+    "id": 157,
+    "name": "Vision Biotech",
+    "industry": "HR Tech",
+    "location": "Indore, India",
+    "employees": 1045,
+    "founded": 2019
+  },
+  {
+    "id": 158,
+    "name": "Consulting Innovations",
+    "industry": "Telecommunications",
+    "location": "Vadodara, India",
+    "employees": 35,
+    "founded": 2010
+  },
+  {
+    "id": 159,
+    "name": "Aerospace Online",
+    "industry": "Event Management",
+    "location": "Bhubaneswar, India",
+    "employees": 74,
+    "founded": 2013
+  },
+  {
+    "id": 160,
+    "name": "Swift Travel",
+    "industry": "EdTech",
+    "location": "Bhopal, India",
+    "employees": 396,
+    "founded": 2019
+  },
+  {
+    "id": 161,
+    "name": "CraftGate",
+    "industry": "FinTech",
+    "location": "Pune, India",
+    "employees": 541,
+    "founded": 2014
+  },
+  {
+    "id": 162,
+    "name": "Food Way",
+    "industry": "Banking",
+    "location": "Jaipur, India",
+    "employees": 1480,
+    "founded": 2013
+  },
+  {
+    "id": 163,
+    "name": "Fast Machine",
+    "industry": "SaaS",
+    "location": "Nagpur, India",
+    "employees": 223,
+    "founded": 2021
+  },
+  {
+    "id": 164,
+    "name": "Expert Innovations",
+    "industry": "Robotics",
+    "location": "Mumbai, India",
+    "employees": 519,
+    "founded": 2020
+  },
+  {
+    "id": 165,
+    "name": "Cyber Aviation",
+    "industry": "PropTech",
+    "location": "Chandigarh, India",
+    "employees": 786,
+    "founded": 2020
+  },
+  {
+    "id": 166,
+    "name": "Quantum Industrial",
+    "industry": "Film Production",
+    "location": "Ahmedabad, India",
+    "employees": 950,
+    "founded": 2024
+  },
+  {
+    "id": 167,
+    "name": "Ultra Dynamics",
+    "industry": "Cybersecurity",
+    "location": "Kolkata, India",
+    "employees": 32,
+    "founded": 2009
+  },
+  {
+    "id": 168,
+    "name": "Animal Bridge",
+    "industry": "Pet Tech",
+    "location": "Bengaluru, India",
+    "employees": 74,
+    "founded": 2017
+  },
+  {
+    "id": 169,
+    "name": "Supreme Place",
+    "industry": "Transportation",
+    "location": "Indore, India",
+    "employees": 602,
+    "founded": 2014
+  },
+  {
+    "id": 170,
+    "name": "Super Path",
+    "industry": "Consulting",
+    "location": "Noida, India",
+    "employees": 1502,
+    "founded": 2016
+  },
+  {
+    "id": 171,
+    "name": "Super Group",
+    "industry": "Retail Tech",
+    "location": "Dehradun, India",
+    "employees": 232,
+    "founded": 2010
+  },
+  {
+    "id": 172,
+    "name": "EdTech Industries",
+    "industry": "FinTech",
+    "location": "Delhi, India",
+    "employees": 1033,
+    "founded": 2010
+  },
+  {
+    "id": 173,
+    "name": "DirectIndustries",
+    "industry": "Semiconductors",
+    "location": "Mysuru, India",
+    "employees": 1020,
+    "founded": 2012
+  },
+  {
+    "id": 174,
+    "name": "Root AgriTech",
+    "industry": "Quantum Computing",
+    "location": "Indore, India",
+    "employees": 2117,
+    "founded": 2005
+  },
+  {
+    "id": 175,
+    "name": "Advertising Labs",
+    "industry": "Pharmaceuticals",
+    "location": "Surat, India",
+    "employees": 64,
+    "founded": 2013
+  },
+  {
+    "id": 176,
+    "name": "CraftAssociates",
+    "industry": "Drones",
+    "location": "Chennai, India",
+    "employees": 155,
+    "founded": 2021
+  },
+  {
+    "id": 177,
+    "name": "Noble Industries",
+    "industry": "IoT",
+    "location": "Ahmedabad, India",
+    "employees": 268,
+    "founded": 2009
+  },
+  {
+    "id": 178,
+    "name": "Security Hub",
+    "industry": "Supply Chain",
+    "location": "Jaipur, India",
+    "employees": 87,
+    "founded": 2007
+  },
+  {
+    "id": 179,
+    "name": "Summit Metaverse",
+    "industry": "E-commerce",
+    "location": "Lucknow, India",
+    "employees": 32,
+    "founded": 2023
+  },
+  {
+    "id": 180,
+    "name": "True Partners",
+    "industry": "CleanTech",
+    "location": "Mumbai, India",
+    "employees": 1844,
+    "founded": 2006
+  },
+  {
+    "id": 181,
+    "name": "Water Partners",
+    "industry": "SaaS",
+    "location": "Hyderabad, India",
+    "employees": 1703,
+    "founded": 2012
+  },
+  {
+    "id": 182,
+    "name": "5G Base",
+    "industry": "Streaming",
+    "location": "Hyderabad, India",
+    "employees": 273,
+    "founded": 2022
+  },
+  {
+    "id": 183,
+    "name": "PureDigital",
+    "industry": "Streaming",
+    "location": "Bhubaneswar, India",
+    "employees": 478,
+    "founded": 2019
+  },
+  {
+    "id": 184,
+    "name": "Grand Sphere",
+    "industry": "Robotics",
+    "location": "Guwahati, India",
+    "employees": 805,
+    "founded": 2008
+  },
+  {
+    "id": 185,
+    "name": "Perfect Path",
+    "industry": "CleanTech",
+    "location": "Surat, India",
+    "employees": 1736,
+    "founded": 2013
+  },
+  {
+    "id": 186,
+    "name": "Elite Robotics",
+    "industry": "Fitness & Wellness",
+    "location": "Mumbai, India",
+    "employees": 780,
+    "founded": 2007
+  },
+  {
+    "id": 187,
+    "name": "Fashion Gate",
+    "industry": "Banking",
+    "location": "Bhopal, India",
+    "employees": 316,
+    "founded": 2021
+  },
+  {
+    "id": 188,
+    "name": "InstantTechnologies",
+    "industry": "Real Estate",
+    "location": "Thiruvananthapuram, India",
+    "employees": 163,
+    "founded": 2008
+  },
+  {
+    "id": 189,
+    "name": "Recruitment Dynamics",
+    "industry": "E-commerce",
+    "location": "Lucknow, India",
+    "employees": 592,
+    "founded": 2007
+  },
+  {
+    "id": 190,
+    "name": "Pure Analytics",
+    "industry": "Media",
+    "location": "Jaipur, India",
+    "employees": 716,
+    "founded": 2010
+  },
+  {
+    "id": 191,
+    "name": "5G Innovations",
+    "industry": "Consulting",
+    "location": "Chennai, India",
+    "employees": 26,
+    "founded": 2019
+  },
+  {
+    "id": 192,
+    "name": "Animation Network",
+    "industry": "Food Processing",
+    "location": "Indore, India",
+    "employees": 516,
+    "founded": 2021
+  },
+  {
+    "id": 193,
+    "name": "Robotics Group",
+    "industry": "Food Delivery",
+    "location": "Kochi, India",
+    "employees": 834,
+    "founded": 2019
+  },
+  {
+    "id": 194,
+    "name": "Real Studio",
+    "industry": "Biotech",
+    "location": "Kolkata, India",
+    "employees": 739,
+    "founded": 2022
+  },
+  {
+    "id": 195,
+    "name": "Rapid Consulting",
+    "industry": "Animal Care",
+    "location": "Dehradun, India",
+    "employees": 55,
+    "founded": 2019
+  },
+  {
+    "id": 196,
+    "name": "AppDigital",
+    "industry": "Web3",
+    "location": "Delhi, India",
+    "employees": 829,
+    "founded": 2005
+  },
+  {
+    "id": 197,
+    "name": "DeltaGate",
+    "industry": "Manufacturing",
+    "location": "Chandigarh, India",
+    "employees": 134,
+    "founded": 2013
+  },
+  {
+    "id": 198,
+    "name": "Manufacturing Online",
+    "industry": "Pet Tech",
+    "location": "Indore, India",
+    "employees": 148,
+    "founded": 2011
+  },
+  {
+    "id": 199,
+    "name": "Quantum Network",
+    "industry": "Insurance",
+    "location": "Mysuru, India",
+    "employees": 376,
+    "founded": 2020
+  },
+  {
+    "id": 200,
+    "name": "Craft AgriTech",
+    "industry": "Gaming",
+    "location": "Pune, India",
+    "employees": 23,
+    "founded": 2006
+  },
+  {
+    "id": 201,
+    "name": "BaseIndustries",
+    "industry": "Music Technology",
+    "location": "Nagpur, India",
+    "employees": 2151,
+    "founded": 2022
+  },
+  {
+    "id": 202,
+    "name": "Gaming Enterprises",
+    "industry": "Artificial Intelligence",
+    "location": "Ahmedabad, India",
+    "employees": 1496,
+    "founded": 2017
+  },
+  {
+    "id": 203,
+    "name": "Tech Drones",
+    "industry": "Marketing Tech",
+    "location": "Coimbatore, India",
+    "employees": 991,
+    "founded": 2023
+  },
+  {
+    "id": 204,
+    "name": "Super Connect",
+    "industry": "Online Education",
+    "location": "Vadodara, India",
+    "employees": 87,
+    "founded": 2021
+  },
+  {
+    "id": 205,
+    "name": "PureEnterprises",
+    "industry": "IoT",
+    "location": "Chennai, India",
+    "employees": 121,
+    "founded": 2018
+  },
+  {
+    "id": 206,
+    "name": "Semiconductors Foundation",
+    "industry": "Medical Devices",
+    "location": "Bengaluru, India",
+    "employees": 149,
+    "founded": 2021
+  },
+  {
+    "id": 207,
+    "name": "Artificial Analytics",
+    "industry": "Real Estate",
+    "location": "Mangaluru, India",
+    "employees": 735,
+    "founded": 2019
+  },
+  {
+    "id": 208,
+    "name": "Direct Metaverse",
+    "industry": "Marketing Tech",
+    "location": "Chennai, India",
+    "employees": 64,
+    "founded": 2012
+  },
+  {
+    "id": 209,
+    "name": "Recruitment Core",
+    "industry": "Animation",
+    "location": "Gurugram, India",
+    "employees": 25,
+    "founded": 2024
+  },
+  {
+    "id": 210,
+    "name": "Info Pet",
+    "industry": "Banking",
+    "location": "Noida, India",
+    "employees": 1652,
+    "founded": 2024
+  },
+  {
+    "id": 211,
+    "name": "Omega Entertainment",
+    "industry": "Metaverse",
+    "location": "Noida, India",
+    "employees": 125,
+    "founded": 2016
+  },
+  {
+    "id": 212,
+    "name": "Water Bridge",
+    "industry": "Agriculture",
+    "location": "Visakhapatnam, India",
+    "employees": 224,
+    "founded": 2017
+  },
+  {
+    "id": 213,
+    "name": "MegaCore",
+    "industry": "Veterinary",
+    "location": "Kochi, India",
+    "employees": 546,
+    "founded": 2020
+  },
+  {
+    "id": 214,
+    "name": "CodePath",
+    "industry": "Streaming",
+    "location": "Guwahati, India",
+    "employees": 276,
+    "founded": 2010
+  },
+  {
+    "id": 215,
+    "name": "HyperBase",
+    "industry": "IoT",
+    "location": "Chandigarh, India",
+    "employees": 1190,
+    "founded": 2006
+  },
+  {
+    "id": 216,
+    "name": "OmegaBridge",
+    "industry": "Veterinary",
+    "location": "Vadodara, India",
+    "employees": 654,
+    "founded": 2017
+  },
+  {
+    "id": 217,
+    "name": "Waste Foundation",
+    "industry": "RegTech",
+    "location": "Chennai, India",
+    "employees": 1234,
+    "founded": 2009
+  },
+  {
+    "id": 218,
+    "name": "Super Associates",
+    "industry": "Fitness & Wellness",
+    "location": "Hyderabad, India",
+    "employees": 181,
+    "founded": 2018
+  },
+  {
+    "id": 219,
+    "name": "Expert Consulting",
+    "industry": "FinTech",
+    "location": "Delhi, India",
+    "employees": 569,
+    "founded": 2008
+  },
+  {
+    "id": 220,
+    "name": "Pure Animation",
+    "industry": "5G Technology",
+    "location": "Surat, India",
+    "employees": 37,
+    "founded": 2019
+  },
+  {
+    "id": 221,
+    "name": "Royal Services",
+    "industry": "CleanTech",
+    "location": "Kochi, India",
+    "employees": 487,
+    "founded": 2006
+  },
+  {
+    "id": 222,
+    "name": "Drones Core",
+    "industry": "AR/VR",
+    "location": "Kochi, India",
+    "employees": 818,
+    "founded": 2006
+  },
+  {
+    "id": 223,
+    "name": "Best Studio",
+    "industry": "PropTech",
+    "location": "Gurugram, India",
+    "employees": 88,
+    "founded": 2013
+  },
+  {
+    "id": 224,
+    "name": "QuickInnovations",
+    "industry": "Pharmaceuticals",
+    "location": "Chennai, India",
+    "employees": 176,
+    "founded": 2021
+  },
+  {
+    "id": 225,
+    "name": "Pharmaceuticals Portal",
+    "industry": "Animation",
+    "location": "Nagpur, India",
+    "employees": 473,
+    "founded": 2019
+  },
+  {
+    "id": 226,
+    "name": "PurePartners",
+    "industry": "E-commerce",
+    "location": "Bhubaneswar, India",
+    "employees": 1193,
+    "founded": 2007
+  },
+  {
+    "id": 227,
+    "name": "RootZone",
+    "industry": "Robotics",
+    "location": "Dehradun, India",
+    "employees": 370,
+    "founded": 2011
+  },
+  {
+    "id": 228,
+    "name": "Agile Solutions",
+    "industry": "Hospitality",
+    "location": "Guwahati, India",
+    "employees": 463,
+    "founded": 2012
+  },
+  {
+    "id": 229,
+    "name": "Ultra Bridge",
+    "industry": "Event Management",
+    "location": "Jaipur, India",
+    "employees": 370,
+    "founded": 2012
+  },
+  {
+    "id": 230,
+    "name": "PureBase",
+    "industry": "Security Systems",
+    "location": "Ahmedabad, India",
+    "employees": 509,
+    "founded": 2019
+  },
+  {
+    "id": 231,
+    "name": "SoftAssociates",
+    "industry": "EdTech",
+    "location": "Coimbatore, India",
+    "employees": 981,
+    "founded": 2015
+  },
+  {
+    "id": 232,
+    "name": "Elite Path",
+    "industry": "Retail Tech",
+    "location": "Thiruvananthapuram, India",
+    "employees": 2184,
+    "founded": 2020
+  },
+  {
+    "id": 233,
+    "name": "Vision Food",
+    "industry": "5G Technology",
+    "location": "Indore, India",
+    "employees": 34,
+    "founded": 2013
+  },
+  {
+    "id": 234,
+    "name": "Elite Insurance",
+    "industry": "Solar Energy",
+    "location": "Guwahati, India",
+    "employees": 1515,
+    "founded": 2022
+  },
+  {
+    "id": 235,
+    "name": "MakeConsulting",
+    "industry": "Retail Tech",
+    "location": "Pune, India",
+    "employees": 254,
+    "founded": 2006
+  },
+  {
+    "id": 236,
+    "name": "GammaGate",
+    "industry": "Robotics",
+    "location": "Lucknow, India",
+    "employees": 1823,
+    "founded": 2010
+  },
+  {
+    "id": 237,
+    "name": "Max Point",
+    "industry": "Legal Tech",
+    "location": "Kochi, India",
+    "employees": 855,
+    "founded": 2006
+  },
+  {
+    "id": 238,
+    "name": "Bright Studio",
+    "industry": "Construction",
+    "location": "Chandigarh, India",
+    "employees": 1633,
+    "founded": 2009
+  },
+  {
+    "id": 239,
+    "name": "SwiftBase",
+    "industry": "Compliance",
+    "location": "Guwahati, India",
+    "employees": 884,
+    "founded": 2009
+  },
+  {
+    "id": 240,
+    "name": "PrimeBridge",
+    "industry": "Food Delivery",
+    "location": "Bengaluru, India",
+    "employees": 60,
+    "founded": 2023
+  },
+  {
+    "id": 241,
+    "name": "SmartPlace",
+    "industry": "Hospitality",
+    "location": "Bengaluru, India",
+    "employees": 581,
+    "founded": 2010
+  },
+  {
+    "id": 242,
+    "name": "Fashion Innovations",
+    "industry": "Renewable Energy",
+    "location": "Kolkata, India",
+    "employees": 990,
+    "founded": 2019
+  },
+  {
+    "id": 243,
+    "name": "SmartPath",
+    "industry": "Sports Tech",
+    "location": "Delhi, India",
+    "employees": 296,
+    "founded": 2017
+  },
+  {
+    "id": 244,
+    "name": "SoftServices",
+    "industry": "Entertainment",
+    "location": "Hyderabad, India",
+    "employees": 29,
+    "founded": 2022
+  },
+  {
+    "id": 245,
+    "name": "Perfect Platform",
+    "industry": "Automotive",
+    "location": "Bhubaneswar, India",
+    "employees": 907,
+    "founded": 2021
+  },
+  {
+    "id": 246,
+    "name": "Textiles Online",
+    "industry": "Blockchain",
+    "location": "Pune, India",
+    "employees": 169,
+    "founded": 2013
+  },
+  {
+    "id": 247,
+    "name": "Voice Labs",
+    "industry": "Animal Care",
+    "location": "Jaipur, India",
+    "employees": 1864,
+    "founded": 2020
+  },
+  {
+    "id": 248,
+    "name": "RootPoint",
+    "industry": "Renewable Energy",
+    "location": "Jaipur, India",
+    "employees": 834,
+    "founded": 2021
+  },
+  {
+    "id": 249,
+    "name": "BetaGate",
+    "industry": "Industrial Automation",
+    "location": "Jaipur, India",
+    "employees": 1522,
+    "founded": 2011
+  },
+  {
+    "id": 250,
+    "name": "Voice Solutions",
+    "industry": "Web3",
+    "location": "Guwahati, India",
+    "employees": 1315,
+    "founded": 2023
+  },
+  {
+    "id": 251,
+    "name": "Elite Way",
+    "industry": "Hospitality",
+    "location": "Indore, India",
+    "employees": 825,
+    "founded": 2021
+  },
+  {
+    "id": 252,
+    "name": "Cloud Food",
+    "industry": "Advertising",
+    "location": "Chennai, India",
+    "employees": 746,
+    "founded": 2010
+  },
+  {
+    "id": 253,
+    "name": "Root Semiconductors",
+    "industry": "Entertainment",
+    "location": "Vadodara, India",
+    "employees": 1760,
+    "founded": 2021
+  },
+  {
+    "id": 254,
+    "name": "Artificial Bridge",
+    "industry": "Fitness & Wellness",
+    "location": "Mysuru, India",
+    "employees": 1940,
+    "founded": 2013
+  },
+  {
+    "id": 255,
+    "name": "Super Web3",
+    "industry": "HealthTech",
+    "location": "Noida, India",
+    "employees": 297,
+    "founded": 2017
+  },
+  {
+    "id": 256,
+    "name": "PureFoundation",
+    "industry": "Sports Tech",
+    "location": "Chennai, India",
+    "employees": 1920,
+    "founded": 2005
+  },
+  {
+    "id": 257,
+    "name": "InnovateCenter",
+    "industry": "Food Delivery",
+    "location": "Thiruvananthapuram, India",
+    "employees": 670,
+    "founded": 2016
+  },
+  {
+    "id": 258,
+    "name": "AppStudio",
+    "industry": "Artificial Intelligence",
+    "location": "Delhi, India",
+    "employees": 1109,
+    "founded": 2006
+  },
+  {
+    "id": 259,
+    "name": "E-learning Labs",
+    "industry": "Voice Technology",
+    "location": "Kolkata, India",
+    "employees": 830,
+    "founded": 2015
+  },
+  {
+    "id": 260,
+    "name": "AppCenter",
+    "industry": "Gaming",
+    "location": "Hyderabad, India",
+    "employees": 384,
+    "founded": 2011
+  },
+  {
+    "id": 261,
+    "name": "Elite Transportation",
+    "industry": "Pet Tech",
+    "location": "Gurugram, India",
+    "employees": 271,
+    "founded": 2019
+  },
+  {
+    "id": 262,
+    "name": "Grand Studio",
+    "industry": "Construction",
+    "location": "Mysuru, India",
+    "employees": 174,
+    "founded": 2018
+  },
+  {
+    "id": 263,
+    "name": "Zenith Advertising",
+    "industry": "Event Management",
+    "location": "Chennai, India",
+    "employees": 317,
+    "founded": 2015
+  },
+  {
+    "id": 264,
+    "name": "Code Logistics",
+    "industry": "Gaming",
+    "location": "Indore, India",
+    "employees": 682,
+    "founded": 2016
+  },
+  {
+    "id": 265,
+    "name": "Next E-commerce",
+    "industry": "Design",
+    "location": "Thiruvananthapuram, India",
+    "employees": 32,
+    "founded": 2011
+  },
+  {
+    "id": 266,
+    "name": "Code Recruitment",
+    "industry": "Food Processing",
+    "location": "Noida, India",
+    "employees": 469,
+    "founded": 2014
+  },
+  {
+    "id": 267,
+    "name": "Info Cybersecurity",
+    "industry": "Metaverse",
+    "location": "Kochi, India",
+    "employees": 720,
+    "founded": 2021
+  },
+  {
+    "id": 268,
+    "name": "Animation Ventures",
+    "industry": "Blockchain",
+    "location": "Noida, India",
+    "employees": 1343,
+    "founded": 2018
+  },
+  {
+    "id": 269,
+    "name": "Ideal Bridge",
+    "industry": "Event Management",
+    "location": "Goa, India",
+    "employees": 557,
+    "founded": 2019
+  },
+  {
+    "id": 270,
+    "name": "Web3 Portal",
+    "industry": "Security Systems",
+    "location": "Gurugram, India",
+    "employees": 1127,
+    "founded": 2023
+  },
+  {
+    "id": 271,
+    "name": "Cloud DevOps",
+    "industry": "Smart Home",
+    "location": "Mysuru, India",
+    "employees": 1035,
+    "founded": 2015
+  },
+  {
+    "id": 272,
+    "name": "SaaS Dynamics",
+    "industry": "Event Management",
+    "location": "Dehradun, India",
+    "employees": 732,
+    "founded": 2020
+  },
+  {
+    "id": 273,
+    "name": "Design Fitness",
+    "industry": "Fashion",
+    "location": "Mumbai, India",
+    "employees": 80,
+    "founded": 2010
+  },
+  {
+    "id": 274,
+    "name": "Ultra Recycling",
+    "industry": "AgriTech",
+    "location": "Gurugram, India",
+    "employees": 29,
+    "founded": 2014
+  },
+  {
+    "id": 275,
+    "name": "Royal Place",
+    "industry": "Pharmaceuticals",
+    "location": "Vadodara, India",
+    "employees": 1348,
+    "founded": 2005
+  },
+  {
+    "id": 276,
+    "name": "Retail Studio",
+    "industry": "Insurance",
+    "location": "Vadodara, India",
+    "employees": 822,
+    "founded": 2009
+  },
+  {
+    "id": 277,
+    "name": "MegaBase",
+    "industry": "5G Technology",
+    "location": "Kolkata, India",
+    "employees": 2162,
+    "founded": 2022
+  },
+  {
+    "id": 278,
+    "name": "AR/VR Online",
+    "industry": "HealthTech",
+    "location": "Chennai, India",
+    "employees": 266,
+    "founded": 2005
+  },
+  {
+    "id": 279,
+    "name": "Advertising Space",
+    "industry": "Nanotechnology",
+    "location": "Mysuru, India",
+    "employees": 134,
+    "founded": 2018
+  },
+  {
+    "id": 280,
+    "name": "RootPartners",
+    "industry": "Aerospace",
+    "location": "Ahmedabad, India",
+    "employees": 51,
+    "founded": 2016
+  },
+  {
+    "id": 281,
+    "name": "Bright Technologies",
+    "industry": "PropTech",
+    "location": "Mangaluru, India",
+    "employees": 1918,
+    "founded": 2007
+  },
+  {
+    "id": 282,
+    "name": "DeltaZone",
+    "industry": "Drones",
+    "location": "Noida, India",
+    "employees": 2077,
+    "founded": 2012
+  },
+  {
+    "id": 283,
+    "name": "Streaming Portal",
+    "industry": "DevOps",
+    "location": "Bhubaneswar, India",
+    "employees": 40,
+    "founded": 2016
+  },
+  {
+    "id": 284,
+    "name": "Zenith Media",
+    "industry": "Quantum Computing",
+    "location": "Pune, India",
+    "employees": 35,
+    "founded": 2018
+  },
+  {
+    "id": 285,
+    "name": "CraftVentures",
+    "industry": "Artificial Intelligence",
+    "location": "Kolkata, India",
+    "employees": 22,
+    "founded": 2020
+  },
+  {
+    "id": 286,
+    "name": "Mega Gate",
+    "industry": "Semiconductors",
+    "location": "Gurugram, India",
+    "employees": 312,
+    "founded": 2009
+  },
+  {
+    "id": 287,
+    "name": "Summit CleanTech",
+    "industry": "HealthTech",
+    "location": "Guwahati, India",
+    "employees": 358,
+    "founded": 2019
+  },
+  {
+    "id": 288,
+    "name": "Best Core",
+    "industry": "Aviation",
+    "location": "Hyderabad, India",
+    "employees": 1623,
+    "founded": 2010
+  },
+  {
+    "id": 289,
+    "name": "Supreme Core",
+    "industry": "Voice Technology",
+    "location": "Guwahati, India",
+    "employees": 259,
+    "founded": 2020
+  },
+  {
+    "id": 290,
+    "name": "Aviation Zone",
+    "industry": "Agriculture",
+    "location": "Jaipur, India",
+    "employees": 840,
+    "founded": 2005
+  },
+  {
+    "id": 291,
+    "name": "5G Way",
+    "industry": "Cybersecurity",
+    "location": "Jaipur, India",
+    "employees": 942,
+    "founded": 2005
+  },
+  {
+    "id": 292,
+    "name": "Noble Network",
+    "industry": "Water Technology",
+    "location": "Vadodara, India",
+    "employees": 70,
+    "founded": 2017
+  },
+  {
+    "id": 293,
+    "name": "ProFoundation",
+    "industry": "Design",
+    "location": "Guwahati, India",
+    "employees": 1190,
+    "founded": 2020
+  },
+  {
+    "id": 294,
+    "name": "Pure Film",
+    "industry": "Surveillance",
+    "location": "Chandigarh, India",
+    "employees": 50,
+    "founded": 2016
+  },
+  {
+    "id": 295,
+    "name": "ZenithWorks",
+    "industry": "Industrial Automation",
+    "location": "Gurugram, India",
+    "employees": 586,
+    "founded": 2012
+  },
+  {
+    "id": 296,
+    "name": "Pure Banking",
+    "industry": "5G Technology",
+    "location": "Gurugram, India",
+    "employees": 2110,
+    "founded": 2019
+  },
+  {
+    "id": 297,
+    "name": "ProSphere",
+    "industry": "Retail Tech",
+    "location": "Indore, India",
+    "employees": 733,
+    "founded": 2010
+  },
+  {
+    "id": 298,
+    "name": "Bright Online",
+    "industry": "Renewable Energy",
+    "location": "Gurugram, India",
+    "employees": 1190,
+    "founded": 2016
+  },
+  {
+    "id": 299,
+    "name": "CraftInnovations",
+    "industry": "Banking",
+    "location": "Noida, India",
+    "employees": 1407,
+    "founded": 2023
+  },
+  {
+    "id": 300,
+    "name": "Prime Core",
+    "industry": "Blockchain",
+    "location": "Coimbatore, India",
+    "employees": 197,
+    "founded": 2021
+  },
+  {
+    "id": 301,
+    "name": "Recycling Sphere",
+    "industry": "Digital Marketing",
+    "location": "Ahmedabad, India",
+    "employees": 704,
+    "founded": 2012
+  },
+  {
+    "id": 302,
+    "name": "DataLabs",
+    "industry": "Solar Energy",
+    "location": "Lucknow, India",
+    "employees": 435,
+    "founded": 2019
+  },
+  {
+    "id": 303,
+    "name": "SuperPath",
+    "industry": "Digital Marketing",
+    "location": "Thiruvananthapuram, India",
+    "employees": 553,
+    "founded": 2021
+  },
+  {
+    "id": 304,
+    "name": "SmartConnect",
+    "industry": "Aviation",
+    "location": "Ahmedabad, India",
+    "employees": 434,
+    "founded": 2017
+  },
+  {
+    "id": 305,
+    "name": "Top Point",
+    "industry": "Machine Learning",
+    "location": "Kochi, India",
+    "employees": 310,
+    "founded": 2005
+  },
+  {
+    "id": 306,
+    "name": "Robotics Place",
+    "industry": "Transportation",
+    "location": "Mangaluru, India",
+    "employees": 1243,
+    "founded": 2015
+  },
+  {
+    "id": 307,
+    "name": "Prime Point",
+    "industry": "Manufacturing",
+    "location": "Visakhapatnam, India",
+    "employees": 2059,
+    "founded": 2009
+  },
+  {
+    "id": 308,
+    "name": "FinTech Foundation",
+    "industry": "Compliance",
+    "location": "Jaipur, India",
+    "employees": 834,
+    "founded": 2008
+  },
+  {
+    "id": 309,
+    "name": "Grand Zone",
+    "industry": "Digital Marketing",
+    "location": "Mysuru, India",
+    "employees": 2111,
+    "founded": 2007
+  },
+  {
+    "id": 310,
+    "name": "Fitness Platform",
+    "industry": "Semiconductors",
+    "location": "Jaipur, India",
+    "employees": 269,
+    "founded": 2024
+  },
+  {
+    "id": 311,
+    "name": "Real Labs",
+    "industry": "CleanTech",
+    "location": "Surat, India",
+    "employees": 205,
+    "founded": 2017
+  },
+  {
+    "id": 312,
+    "name": "Quick Automotive",
+    "industry": "Streaming",
+    "location": "Indore, India",
+    "employees": 32,
+    "founded": 2007
+  },
+  {
+    "id": 313,
+    "name": "PeakWay",
+    "industry": "IoT",
+    "location": "Bhubaneswar, India",
+    "employees": 125,
+    "founded": 2010
+  },
+  {
+    "id": 314,
+    "name": "OmegaAnalytics",
+    "industry": "Biotech",
+    "location": "Vadodara, India",
+    "employees": 506,
+    "founded": 2018
+  },
+  {
+    "id": 315,
+    "name": "Telecommunications Systems",
+    "industry": "IoT",
+    "location": "Bhopal, India",
+    "employees": 1055,
+    "founded": 2014
+  },
+  {
+    "id": 316,
+    "name": "Software Point",
+    "industry": "Veterinary",
+    "location": "Pune, India",
+    "employees": 148,
+    "founded": 2011
+  },
+  {
+    "id": 317,
+    "name": "Noble Corp",
+    "industry": "EdTech",
+    "location": "Guwahati, India",
+    "employees": 1387,
+    "founded": 2010
+  },
+  {
+    "id": 318,
+    "name": "InfoAnalytics",
+    "industry": "Travel & Tourism",
+    "location": "Coimbatore, India",
+    "employees": 25,
+    "founded": 2005
+  },
+  {
+    "id": 319,
+    "name": "DevOps Path",
+    "industry": "Medical Devices",
+    "location": "Coimbatore, India",
+    "employees": 1065,
+    "founded": 2014
+  },
+  {
+    "id": 320,
+    "name": "Data Transportation",
+    "industry": "Digital Marketing",
+    "location": "Delhi, India",
+    "employees": 24,
+    "founded": 2012
+  },
+  {
+    "id": 321,
+    "name": "Omega Food",
+    "industry": "Consulting",
+    "location": "Bhopal, India",
+    "employees": 79,
+    "founded": 2014
+  },
+  {
+    "id": 322,
+    "name": "BuildSpace",
+    "industry": "Banking",
+    "location": "Jaipur, India",
+    "employees": 20,
+    "founded": 2014
+  },
+  {
+    "id": 323,
+    "name": "Best Space",
+    "industry": "Real Estate",
+    "location": "Dehradun, India",
+    "employees": 23,
+    "founded": 2009
+  },
+  {
+    "id": 324,
+    "name": "Vision Solar",
+    "industry": "Film Production",
+    "location": "Lucknow, India",
+    "employees": 592,
+    "founded": 2014
+  },
+  {
+    "id": 325,
+    "name": "HardLabs",
+    "industry": "Biotech",
+    "location": "Mumbai, India",
+    "employees": 195,
+    "founded": 2015
+  },
+  {
+    "id": 326,
+    "name": "Great Studio",
+    "industry": "DevOps",
+    "location": "Kolkata, India",
+    "employees": 987,
+    "founded": 2024
+  },
+  {
+    "id": 327,
+    "name": "Noble Sphere",
+    "industry": "Telecommunications",
+    "location": "Mangaluru, India",
+    "employees": 70,
+    "founded": 2009
+  },
+  {
+    "id": 328,
+    "name": "Vertex Voice",
+    "industry": "Real Estate",
+    "location": "Nagpur, India",
+    "employees": 746,
+    "founded": 2020
+  },
+  {
+    "id": 329,
+    "name": "Rapid E-learning",
+    "industry": "Food Delivery",
+    "location": "Kochi, India",
+    "employees": 1114,
+    "founded": 2020
+  },
+  {
+    "id": 330,
+    "name": "Max Portal",
+    "industry": "Gaming",
+    "location": "Ahmedabad, India",
+    "employees": 22,
+    "founded": 2022
+  },
+  {
+    "id": 331,
+    "name": "Biotech Way",
+    "industry": "Quantum Computing",
+    "location": "Mangaluru, India",
+    "employees": 893,
+    "founded": 2006
+  },
+  {
+    "id": 332,
+    "name": "Web Streaming",
+    "industry": "Advertising",
+    "location": "Bhopal, India",
+    "employees": 644,
+    "founded": 2005
+  },
+  {
+    "id": 333,
+    "name": "Make Web3",
+    "industry": "Electronics",
+    "location": "Gurugram, India",
+    "employees": 850,
+    "founded": 2022
+  },
+  {
+    "id": 334,
+    "name": "Ultra Technologies",
+    "industry": "AR/VR",
+    "location": "Gurugram, India",
+    "employees": 1660,
+    "founded": 2016
+  },
+  {
+    "id": 335,
+    "name": "Smart Pharmaceuticals",
+    "industry": "Agriculture",
+    "location": "Jaipur, India",
+    "employees": 38,
+    "founded": 2012
+  },
+  {
+    "id": 336,
+    "name": "Hyper AR/VR",
+    "industry": "Blockchain",
+    "location": "Noida, India",
+    "employees": 1063,
+    "founded": 2011
+  },
+  {
+    "id": 337,
+    "name": "ProAssociates",
+    "industry": "Water Technology",
+    "location": "Chennai, India",
+    "employees": 1541,
+    "founded": 2006
+  },
+  {
+    "id": 338,
+    "name": "RapidHub",
+    "industry": "HR Tech",
+    "location": "Jaipur, India",
+    "employees": 42,
+    "founded": 2011
+  },
+  {
+    "id": 339,
+    "name": "NetDynamics",
+    "industry": "Warehousing",
+    "location": "Bengaluru, India",
+    "employees": 162,
+    "founded": 2014
+  },
+  {
+    "id": 340,
+    "name": "Voice Associates",
+    "industry": "DevOps",
+    "location": "Noida, India",
+    "employees": 268,
+    "founded": 2017
+  },
+  {
+    "id": 341,
+    "name": "Ultimate Systems",
+    "industry": "Recruitment",
+    "location": "Delhi, India",
+    "employees": 542,
+    "founded": 2010
+  },
+  {
+    "id": 342,
+    "name": "Hyper Space",
+    "industry": "Smart Home",
+    "location": "Chandigarh, India",
+    "employees": 1634,
+    "founded": 2024
+  },
+  {
+    "id": 343,
+    "name": "Fast Zone",
+    "industry": "Voice Technology",
+    "location": "Ahmedabad, India",
+    "employees": 1544,
+    "founded": 2021
+  },
+  {
+    "id": 344,
+    "name": "Pet Industries",
+    "industry": "Cybersecurity",
+    "location": "Indore, India",
+    "employees": 1856,
+    "founded": 2011
+  },
+  {
+    "id": 345,
+    "name": "Biotech Sphere",
+    "industry": "Travel & Tourism",
+    "location": "Delhi, India",
+    "employees": 708,
+    "founded": 2015
+  },
+  {
+    "id": 346,
+    "name": "DesignBridge",
+    "industry": "IoT",
+    "location": "Visakhapatnam, India",
+    "employees": 1011,
+    "founded": 2016
+  },
+  {
+    "id": 347,
+    "name": "AgriTech Labs",
+    "industry": "Supply Chain",
+    "location": "Mumbai, India",
+    "employees": 1395,
+    "founded": 2006
+  },
+  {
+    "id": 348,
+    "name": "Swift Bridge",
+    "industry": "Food Delivery",
+    "location": "Visakhapatnam, India",
+    "employees": 278,
+    "founded": 2024
+  },
+  {
+    "id": 349,
+    "name": "Direct Food",
+    "industry": "Automotive",
+    "location": "Hyderabad, India",
+    "employees": 2085,
+    "founded": 2016
+  },
+  {
+    "id": 350,
+    "name": "Fast Way",
+    "industry": "Manufacturing",
+    "location": "Ahmedabad, India",
+    "employees": 686,
+    "founded": 2022
+  },
+  {
+    "id": 351,
+    "name": "ProHub",
+    "industry": "Fashion",
+    "location": "Kolkata, India",
+    "employees": 2163,
+    "founded": 2012
+  },
+  {
+    "id": 352,
+    "name": "Quantum Solutions",
+    "industry": "Automotive",
+    "location": "Nagpur, India",
+    "employees": 416,
+    "founded": 2009
+  },
+  {
+    "id": 353,
+    "name": "Aviation Point",
+    "industry": "Retail Tech",
+    "location": "Surat, India",
+    "employees": 65,
+    "founded": 2019
+  },
+  {
+    "id": 354,
+    "name": "E-learning Core",
+    "industry": "AgriTech",
+    "location": "Delhi, India",
+    "employees": 204,
+    "founded": 2009
+  },
+  {
+    "id": 355,
+    "name": "Super Telecommunications",
+    "industry": "Water Technology",
+    "location": "Mumbai, India",
+    "employees": 988,
+    "founded": 2018
+  },
+  {
+    "id": 356,
+    "name": "Info Recycling",
+    "industry": "Aerospace",
+    "location": "Vadodara, India",
+    "employees": 808,
+    "founded": 2007
+  },
+  {
+    "id": 357,
+    "name": "Hyper Dynamics",
+    "industry": "Pet Tech",
+    "location": "Coimbatore, India",
+    "employees": 651,
+    "founded": 2013
+  },
+  {
+    "id": 358,
+    "name": "Net Water",
+    "industry": "Retail Tech",
+    "location": "Vadodara, India",
+    "employees": 1135,
+    "founded": 2017
+  },
+  {
+    "id": 359,
+    "name": "Elite Center",
+    "industry": "Logistics",
+    "location": "Coimbatore, India",
+    "employees": 305,
+    "founded": 2012
+  },
+  {
+    "id": 360,
+    "name": "Fitness Hub",
+    "industry": "Retail Tech",
+    "location": "Pune, India",
+    "employees": 35,
+    "founded": 2022
+  },
+  {
+    "id": 361,
+    "name": "MakeGroup",
+    "industry": "Fashion",
+    "location": "Gurugram, India",
+    "employees": 1514,
+    "founded": 2023
+  },
+  {
+    "id": 362,
+    "name": "Pro Aerospace",
+    "industry": "Food Delivery",
+    "location": "Mumbai, India",
+    "employees": 129,
+    "founded": 2006
+  },
+  {
+    "id": 363,
+    "name": "Travel Consulting",
+    "industry": "DevOps",
+    "location": "Mumbai, India",
+    "employees": 669,
+    "founded": 2022
+  },
+  {
+    "id": 364,
+    "name": "Agile Systems",
+    "industry": "Animal Care",
+    "location": "Indore, India",
+    "employees": 1068,
+    "founded": 2015
+  },
+  {
+    "id": 365,
+    "name": "Pure Network",
+    "industry": "Security Systems",
+    "location": "Chennai, India",
+    "employees": 562,
+    "founded": 2008
+  },
+  {
+    "id": 366,
+    "name": "Bold Enterprises",
+    "industry": "Water Technology",
+    "location": "Coimbatore, India",
+    "employees": 53,
+    "founded": 2012
+  },
+  {
+    "id": 367,
+    "name": "AlphaTechnologies",
+    "industry": "FinTech",
+    "location": "Noida, India",
+    "employees": 23,
+    "founded": 2024
+  },
+  {
+    "id": 368,
+    "name": "RapidCore",
+    "industry": "IoT",
+    "location": "Kolkata, India",
+    "employees": 46,
+    "founded": 2010
+  },
+  {
+    "id": 369,
+    "name": "Real Biotech",
+    "industry": "Electronics",
+    "location": "Nagpur, India",
+    "employees": 259,
+    "founded": 2024
+  },
+  {
+    "id": 370,
+    "name": "Royal Enterprises",
+    "industry": "Insurance",
+    "location": "Bengaluru, India",
+    "employees": 460,
+    "founded": 2023
+  },
+  {
+    "id": 371,
+    "name": "Delta Food",
+    "industry": "PropTech",
+    "location": "Chandigarh, India",
+    "employees": 69,
+    "founded": 2005
+  },
+  {
+    "id": 372,
+    "name": "InnovateAnalytics",
+    "industry": "Drones",
+    "location": "Visakhapatnam, India",
+    "employees": 49,
+    "founded": 2024
+  },
+  {
+    "id": 373,
+    "name": "Beta Data",
+    "industry": "Warehousing",
+    "location": "Noida, India",
+    "employees": 30,
+    "founded": 2018
+  },
+  {
+    "id": 374,
+    "name": "Expert Analytics",
+    "industry": "AgriTech",
+    "location": "Ahmedabad, India",
+    "employees": 264,
+    "founded": 2009
+  },
+  {
+    "id": 375,
+    "name": "Aerospace Core",
+    "industry": "Aerospace",
+    "location": "Kolkata, India",
+    "employees": 24,
+    "founded": 2006
+  },
+  {
+    "id": 376,
+    "name": "SmartHub",
+    "industry": "5G Technology",
+    "location": "Goa, India",
+    "employees": 444,
+    "founded": 2012
+  },
+  {
+    "id": 377,
+    "name": "NextBase",
+    "industry": "Security Systems",
+    "location": "Hyderabad, India",
+    "employees": 1623,
+    "founded": 2018
+  },
+  {
+    "id": 378,
+    "name": "HardLink",
+    "industry": "Banking",
+    "location": "Vadodara, India",
+    "employees": 132,
+    "founded": 2009
+  },
+  {
+    "id": 379,
+    "name": "HyperFoundation",
+    "industry": "Advertising",
+    "location": "Mumbai, India",
+    "employees": 287,
+    "founded": 2016
+  },
+  {
+    "id": 380,
+    "name": "Ultra Industries",
+    "industry": "Cybersecurity",
+    "location": "Kolkata, India",
+    "employees": 205,
+    "founded": 2008
+  },
+  {
+    "id": 381,
+    "name": "PrimeConsulting",
+    "industry": "HR Tech",
+    "location": "Mumbai, India",
+    "employees": 1011,
+    "founded": 2007
+  },
+  {
+    "id": 382,
+    "name": "Digital SaaS",
+    "industry": "AgriTech",
+    "location": "Surat, India",
+    "employees": 179,
+    "founded": 2014
+  },
+  {
+    "id": 383,
+    "name": "Travel Network",
+    "industry": "Machine Learning",
+    "location": "Kochi, India",
+    "employees": 355,
+    "founded": 2018
+  },
+  {
+    "id": 384,
+    "name": "Bold Corp",
+    "industry": "Streaming",
+    "location": "Goa, India",
+    "employees": 320,
+    "founded": 2017
+  },
+  {
+    "id": 385,
+    "name": "Base SaaS",
+    "industry": "Transportation",
+    "location": "Surat, India",
+    "employees": 261,
+    "founded": 2022
+  },
+  {
+    "id": 386,
+    "name": "Aerospace Zone",
+    "industry": "Logistics",
+    "location": "Jaipur, India",
+    "employees": 262,
+    "founded": 2006
+  },
+  {
+    "id": 387,
+    "name": "True Metaverse",
+    "industry": "Pharmaceuticals",
+    "location": "Lucknow, India",
+    "employees": 301,
+    "founded": 2022
+  },
+  {
+    "id": 388,
+    "name": "DesignVentures",
+    "industry": "Construction",
+    "location": "Bengaluru, India",
+    "employees": 1427,
+    "founded": 2016
+  },
+  {
+    "id": 389,
+    "name": "Smart Place",
+    "industry": "Fitness & Wellness",
+    "location": "Noida, India",
+    "employees": 263,
+    "founded": 2019
+  },
+  {
+    "id": 390,
+    "name": "Mega Enterprises",
+    "industry": "Smart Home",
+    "location": "Guwahati, India",
+    "employees": 134,
+    "founded": 2006
+  },
+  {
+    "id": 391,
+    "name": "Water Group",
+    "industry": "Automotive",
+    "location": "Bengaluru, India",
+    "employees": 843,
+    "founded": 2016
+  },
+  {
+    "id": 392,
+    "name": "Real Connect",
+    "industry": "Warehousing",
+    "location": "Nagpur, India",
+    "employees": 53,
+    "founded": 2021
+  },
+  {
+    "id": 393,
+    "name": "Build Textiles",
+    "industry": "Streaming",
+    "location": "Bhubaneswar, India",
+    "employees": 1155,
+    "founded": 2012
+  },
+  {
+    "id": 394,
+    "name": "Noble Hub",
+    "industry": "Robotics",
+    "location": "Dehradun, India",
+    "employees": 176,
+    "founded": 2013
+  },
+  {
+    "id": 395,
+    "name": "SwiftOnline",
+    "industry": "Streaming",
+    "location": "Gurugram, India",
+    "employees": 684,
+    "founded": 2006
+  },
+  {
+    "id": 396,
+    "name": "Noble Consulting",
+    "industry": "Manufacturing",
+    "location": "Dehradun, India",
+    "employees": 229,
+    "founded": 2020
+  },
+  {
+    "id": 397,
+    "name": "Hyper Hub",
+    "industry": "Cybersecurity",
+    "location": "Bengaluru, India",
+    "employees": 341,
+    "founded": 2021
+  },
+  {
+    "id": 398,
+    "name": "Grand Hub",
+    "industry": "E-learning",
+    "location": "Chennai, India",
+    "employees": 1481,
+    "founded": 2010
+  },
+  {
+    "id": 399,
+    "name": "Fast Innovations",
+    "industry": "Digital Marketing",
+    "location": "Surat, India",
+    "employees": 2139,
+    "founded": 2006
+  },
+  {
+    "id": 400,
+    "name": "Net Textiles",
+    "industry": "5G Technology",
+    "location": "Ahmedabad, India",
+    "employees": 689,
+    "founded": 2019
+  },
+  {
+    "id": 401,
+    "name": "Agriculture Sphere",
+    "industry": "CleanTech",
+    "location": "Kolkata, India",
+    "employees": 48,
+    "founded": 2008
+  },
+  {
+    "id": 402,
+    "name": "Quick Labs",
+    "industry": "Waste Management",
+    "location": "Lucknow, India",
+    "employees": 1069,
+    "founded": 2008
+  },
+  {
+    "id": 403,
+    "name": "Ultra Partners",
+    "industry": "Cybersecurity",
+    "location": "Pune, India",
+    "employees": 193,
+    "founded": 2021
+  },
+  {
+    "id": 404,
+    "name": "Hyper Zone",
+    "industry": "Entertainment",
+    "location": "Chandigarh, India",
+    "employees": 82,
+    "founded": 2005
+  },
+  {
+    "id": 405,
+    "name": "Prime Labs",
+    "industry": "Solar Energy",
+    "location": "Lucknow, India",
+    "employees": 326,
+    "founded": 2007
+  },
+  {
+    "id": 406,
+    "name": "Apex Healthcare",
+    "industry": "Recruitment",
+    "location": "Bhopal, India",
+    "employees": 1154,
+    "founded": 2008
+  },
+  {
+    "id": 407,
+    "name": "Agriculture Zone",
+    "industry": "5G Technology",
+    "location": "Coimbatore, India",
+    "employees": 20,
+    "founded": 2009
+  },
+  {
+    "id": 408,
+    "name": "Warehousing Place",
+    "industry": "5G Technology",
+    "location": "Dehradun, India",
+    "employees": 1249,
+    "founded": 2013
+  },
+  {
+    "id": 409,
+    "name": "Peak Group",
+    "industry": "Sports Tech",
+    "location": "Mangaluru, India",
+    "employees": 959,
+    "founded": 2011
+  },
+  {
+    "id": 410,
+    "name": "Instant Surveillance",
+    "industry": "Legal Tech",
+    "location": "Lucknow, India",
+    "employees": 1082,
+    "founded": 2022
+  },
+  {
+    "id": 411,
+    "name": "Quick Event",
+    "industry": "E-learning",
+    "location": "Guwahati, India",
+    "employees": 1840,
+    "founded": 2017
+  },
+  {
+    "id": 412,
+    "name": "Info Insurance",
+    "industry": "Fashion",
+    "location": "Lucknow, India",
+    "employees": 219,
+    "founded": 2013
+  },
+  {
+    "id": 413,
+    "name": "Max Partners",
+    "industry": "Animal Care",
+    "location": "Jaipur, India",
+    "employees": 1101,
+    "founded": 2009
+  },
+  {
+    "id": 414,
+    "name": "Biotech Partners",
+    "industry": "Waste Management",
+    "location": "Chandigarh, India",
+    "employees": 42,
+    "founded": 2016
+  },
+  {
+    "id": 415,
+    "name": "Tech Animal",
+    "industry": "Biotech",
+    "location": "Guwahati, India",
+    "employees": 2110,
+    "founded": 2022
+  },
+  {
+    "id": 416,
+    "name": "Max Solutions",
+    "industry": "Solar Energy",
+    "location": "Hyderabad, India",
+    "employees": 82,
+    "founded": 2011
+  },
+  {
+    "id": 417,
+    "name": "5G Consulting",
+    "industry": "E-commerce",
+    "location": "Mumbai, India",
+    "employees": 492,
+    "founded": 2013
+  },
+  {
+    "id": 418,
+    "name": "Quick Entertainment",
+    "industry": "Telecommunications",
+    "location": "Surat, India",
+    "employees": 105,
+    "founded": 2009
+  },
+  {
+    "id": 419,
+    "name": "SaaS Platform",
+    "industry": "Media",
+    "location": "Vadodara, India",
+    "employees": 2159,
+    "founded": 2007
+  },
+  {
+    "id": 420,
+    "name": "Drones Place",
+    "industry": "AR/VR",
+    "location": "Hyderabad, India",
+    "employees": 1009,
+    "founded": 2014
+  },
+  {
+    "id": 421,
+    "name": "Future SaaS",
+    "industry": "Veterinary",
+    "location": "Bhopal, India",
+    "employees": 48,
+    "founded": 2021
+  },
+  {
+    "id": 422,
+    "name": "Cyber Animal",
+    "industry": "Transportation",
+    "location": "Hyderabad, India",
+    "employees": 390,
+    "founded": 2010
+  },
+  {
+    "id": 423,
+    "name": "Transportation Works",
+    "industry": "FinTech",
+    "location": "Jaipur, India",
+    "employees": 575,
+    "founded": 2005
+  },
+  {
+    "id": 424,
+    "name": "SaaS Ventures",
+    "industry": "CleanTech",
+    "location": "Thiruvananthapuram, India",
+    "employees": 67,
+    "founded": 2010
+  },
+  {
+    "id": 425,
+    "name": "Pure Group",
+    "industry": "Streaming",
+    "location": "Bhubaneswar, India",
+    "employees": 770,
+    "founded": 2017
+  },
+  {
+    "id": 426,
+    "name": "Plus Digital",
+    "industry": "Veterinary",
+    "location": "Nagpur, India",
+    "employees": 37,
+    "founded": 2014
+  },
+  {
+    "id": 427,
+    "name": "Quick Manufacturing",
+    "industry": "Recycling",
+    "location": "Lucknow, India",
+    "employees": 2079,
+    "founded": 2011
+  },
+  {
+    "id": 428,
+    "name": "EliteSphere",
+    "industry": "Cloud Computing",
+    "location": "Nagpur, India",
+    "employees": 182,
+    "founded": 2023
+  },
+  {
+    "id": 429,
+    "name": "Transportation Space",
+    "industry": "Voice Technology",
+    "location": "Bhubaneswar, India",
+    "employees": 50,
+    "founded": 2018
+  },
+  {
+    "id": 430,
+    "name": "Base Agriculture",
+    "industry": "Real Estate",
+    "location": "Thiruvananthapuram, India",
+    "employees": 133,
+    "founded": 2019
+  },
+  {
+    "id": 431,
+    "name": "Rapid Connect",
+    "industry": "SaaS",
+    "location": "Delhi, India",
+    "employees": 305,
+    "founded": 2018
+  },
+  {
+    "id": 432,
+    "name": "Supreme Digital",
+    "industry": "Agriculture",
+    "location": "Bhopal, India",
+    "employees": 1317,
+    "founded": 2020
+  },
+  {
+    "id": 433,
+    "name": "Electronics Core",
+    "industry": "Drones",
+    "location": "Noida, India",
+    "employees": 1081,
+    "founded": 2005
+  },
+  {
+    "id": 434,
+    "name": "ZenithSolutions",
+    "industry": "Telecommunications",
+    "location": "Kolkata, India",
+    "employees": 2073,
+    "founded": 2008
+  },
+  {
+    "id": 435,
+    "name": "TruePortal",
+    "industry": "Pharmaceuticals",
+    "location": "Thiruvananthapuram, India",
+    "employees": 192,
+    "founded": 2019
+  },
+  {
+    "id": 436,
+    "name": "AR/VR Dynamics",
+    "industry": "5G Technology",
+    "location": "Kochi, India",
+    "employees": 221,
+    "founded": 2016
+  },
+  {
+    "id": 437,
+    "name": "BasePoint",
+    "industry": "E-commerce",
+    "location": "Mumbai, India",
+    "employees": 598,
+    "founded": 2006
+  },
+  {
+    "id": 438,
+    "name": "UltraCore",
+    "industry": "Aerospace",
+    "location": "Bengaluru, India",
+    "employees": 250,
+    "founded": 2008
+  },
+  {
+    "id": 439,
+    "name": "Rapid DevOps",
+    "industry": "Biotech",
+    "location": "Jaipur, India",
+    "employees": 260,
+    "founded": 2017
+  },
+  {
+    "id": 440,
+    "name": "Smart Enterprises",
+    "industry": "Cloud Computing",
+    "location": "Mysuru, India",
+    "employees": 487,
+    "founded": 2008
+  },
+  {
+    "id": 441,
+    "name": "Pure Associates",
+    "industry": "Drones",
+    "location": "Gurugram, India",
+    "employees": 393,
+    "founded": 2007
+  },
+  {
+    "id": 442,
+    "name": "InfinitePlatform",
+    "industry": "Metaverse",
+    "location": "Nagpur, India",
+    "employees": 546,
+    "founded": 2024
+  },
+  {
+    "id": 443,
+    "name": "MakePoint",
+    "industry": "E-commerce",
+    "location": "Bhubaneswar, India",
+    "employees": 671,
+    "founded": 2007
+  },
+  {
+    "id": 444,
+    "name": "BetaWorks",
+    "industry": "Security Systems",
+    "location": "Indore, India",
+    "employees": 677,
+    "founded": 2018
+  },
+  {
+    "id": 445,
+    "name": "Real Foundation",
+    "industry": "Animal Care",
+    "location": "Mangaluru, India",
+    "employees": 86,
+    "founded": 2012
+  },
+  {
+    "id": 446,
+    "name": "Noble Online",
+    "industry": "Marketing Tech",
+    "location": "Hyderabad, India",
+    "employees": 141,
+    "founded": 2023
+  },
+  {
+    "id": 447,
+    "name": "DigitalAssociates",
+    "industry": "Metaverse",
+    "location": "Noida, India",
+    "employees": 47,
+    "founded": 2006
+  },
+  {
+    "id": 448,
+    "name": "RootBridge",
+    "industry": "Smart Home",
+    "location": "Lucknow, India",
+    "employees": 2087,
+    "founded": 2010
+  },
+  {
+    "id": 449,
+    "name": "FastConnect",
+    "industry": "Metaverse",
+    "location": "Mysuru, India",
+    "employees": 256,
+    "founded": 2018
+  },
+  {
+    "id": 450,
+    "name": "Build Music",
+    "industry": "Environmental",
+    "location": "Mysuru, India",
+    "employees": 72,
+    "founded": 2017
+  },
+  {
+    "id": 451,
+    "name": "Royal Innovations",
+    "industry": "Insurance",
+    "location": "Ahmedabad, India",
+    "employees": 125,
+    "founded": 2005
+  },
+  {
+    "id": 452,
+    "name": "Max Studio",
+    "industry": "Retail Tech",
+    "location": "Thiruvananthapuram, India",
+    "employees": 52,
+    "founded": 2023
+  },
+  {
+    "id": 453,
+    "name": "Quick Warehousing",
+    "industry": "E-learning",
+    "location": "Nagpur, India",
+    "employees": 175,
+    "founded": 2011
+  },
+  {
+    "id": 454,
+    "name": "Cyber Waste",
+    "industry": "Quantum Computing",
+    "location": "Guwahati, India",
+    "employees": 1551,
+    "founded": 2017
+  },
+  {
+    "id": 455,
+    "name": "Cloud Automotive",
+    "industry": "Animation",
+    "location": "Guwahati, India",
+    "employees": 70,
+    "founded": 2014
+  },
+  {
+    "id": 456,
+    "name": "Banking Partners",
+    "industry": "Digital Marketing",
+    "location": "Bengaluru, India",
+    "employees": 1333,
+    "founded": 2023
+  },
+  {
+    "id": 457,
+    "name": "Food Corp",
+    "industry": "Food Processing",
+    "location": "Hyderabad, India",
+    "employees": 1976,
+    "founded": 2008
+  },
+  {
+    "id": 458,
+    "name": "Construction Group",
+    "industry": "Renewable Energy",
+    "location": "Kolkata, India",
+    "employees": 902,
+    "founded": 2009
+  },
+  {
+    "id": 459,
+    "name": "Hyper Digital",
+    "industry": "Textiles",
+    "location": "Gurugram, India",
+    "employees": 231,
+    "founded": 2020
+  },
+  {
+    "id": 460,
+    "name": "Quantum Works",
+    "industry": "Fitness & Wellness",
+    "location": "Indore, India",
+    "employees": 1422,
+    "founded": 2018
+  },
+  {
+    "id": 461,
+    "name": "Agile Sphere",
+    "industry": "Compliance",
+    "location": "Mysuru, India",
+    "employees": 38,
+    "founded": 2015
+  },
+  {
+    "id": 462,
+    "name": "DevOps Way",
+    "industry": "Data Science",
+    "location": "Noida, India",
+    "employees": 2120,
+    "founded": 2021
+  },
+  {
+    "id": 463,
+    "name": "Ideal Foundation",
+    "industry": "Security Systems",
+    "location": "Goa, India",
+    "employees": 955,
+    "founded": 2010
+  },
+  {
+    "id": 464,
+    "name": "AppInnovations",
+    "industry": "Film Production",
+    "location": "Nagpur, India",
+    "employees": 67,
+    "founded": 2010
+  },
+  {
+    "id": 465,
+    "name": "SuperEnterprises",
+    "industry": "Blockchain",
+    "location": "Lucknow, India",
+    "employees": 23,
+    "founded": 2006
+  },
+  {
+    "id": 466,
+    "name": "Soft Robotics",
+    "industry": "Voice Technology",
+    "location": "Bhubaneswar, India",
+    "employees": 1461,
+    "founded": 2010
+  },
+  {
+    "id": 467,
+    "name": "CleanTech Place",
+    "industry": "Surveillance",
+    "location": "Jaipur, India",
+    "employees": 418,
+    "founded": 2006
+  },
+  {
+    "id": 468,
+    "name": "Quantum Marketing",
+    "industry": "Agriculture",
+    "location": "Hyderabad, India",
+    "employees": 1997,
+    "founded": 2022
+  },
+  {
+    "id": 469,
+    "name": "Rapid Legal",
+    "industry": "Quantum Computing",
+    "location": "Coimbatore, India",
+    "employees": 1068,
+    "founded": 2009
+  },
+  {
+    "id": 470,
+    "name": "SuperBridge",
+    "industry": "FinTech",
+    "location": "Mangaluru, India",
+    "employees": 1187,
+    "founded": 2020
+  },
+  {
+    "id": 471,
+    "name": "Royal Zone",
+    "industry": "Web3",
+    "location": "Indore, India",
+    "employees": 28,
+    "founded": 2007
+  },
+  {
+    "id": 472,
+    "name": "Elite Ventures",
+    "industry": "Supply Chain",
+    "location": "Hyderabad, India",
+    "employees": 2151,
+    "founded": 2011
+  },
+  {
+    "id": 473,
+    "name": "QuantumLabs",
+    "industry": "HR Tech",
+    "location": "Thiruvananthapuram, India",
+    "employees": 81,
+    "founded": 2023
+  },
+  {
+    "id": 474,
+    "name": "Waste Technologies",
+    "industry": "Security Systems",
+    "location": "Mumbai, India",
+    "employees": 76,
+    "founded": 2006
+  },
+  {
+    "id": 475,
+    "name": "Smart Space",
+    "industry": "Water Technology",
+    "location": "Bhopal, India",
+    "employees": 547,
+    "founded": 2018
+  },
+  {
+    "id": 476,
+    "name": "Nova Industrial",
+    "industry": "AgriTech",
+    "location": "Dehradun, India",
+    "employees": 422,
+    "founded": 2018
+  },
+  {
+    "id": 477,
+    "name": "Prime Place",
+    "industry": "Compliance",
+    "location": "Kochi, India",
+    "employees": 871,
+    "founded": 2024
+  },
+  {
+    "id": 478,
+    "name": "NetAnalytics",
+    "industry": "Gaming",
+    "location": "Guwahati, India",
+    "employees": 1711,
+    "founded": 2010
+  },
+  {
+    "id": 479,
+    "name": "Instant Retail",
+    "industry": "Machine Learning",
+    "location": "Guwahati, India",
+    "employees": 610,
+    "founded": 2018
+  },
+  {
+    "id": 480,
+    "name": "Elite DevOps",
+    "industry": "Animation",
+    "location": "Lucknow, India",
+    "employees": 286,
+    "founded": 2014
+  },
+  {
+    "id": 481,
+    "name": "BetaWay",
+    "industry": "Cybersecurity",
+    "location": "Mangaluru, India",
+    "employees": 1976,
+    "founded": 2021
+  },
+  {
+    "id": 482,
+    "name": "Alpha Industrial",
+    "industry": "Animation",
+    "location": "Hyderabad, India",
+    "employees": 61,
+    "founded": 2011
+  },
+  {
+    "id": 483,
+    "name": "Cloud Advertising",
+    "industry": "AgriTech",
+    "location": "Lucknow, India",
+    "employees": 1490,
+    "founded": 2021
+  },
+  {
+    "id": 484,
+    "name": "Future Supply",
+    "industry": "Animation",
+    "location": "Delhi, India",
+    "employees": 530,
+    "founded": 2022
+  },
+  {
+    "id": 485,
+    "name": "MegaGroup",
+    "industry": "Warehousing",
+    "location": "Kochi, India",
+    "employees": 265,
+    "founded": 2022
+  },
+  {
+    "id": 486,
+    "name": "Electronics Labs",
+    "industry": "Recycling",
+    "location": "Pune, India",
+    "employees": 627,
+    "founded": 2022
+  },
+  {
+    "id": 487,
+    "name": "Ultimate Dynamics",
+    "industry": "Blockchain",
+    "location": "Indore, India",
+    "employees": 932,
+    "founded": 2015
+  },
+  {
+    "id": 488,
+    "name": "Agile Core",
+    "industry": "Streaming",
+    "location": "Thiruvananthapuram, India",
+    "employees": 32,
+    "founded": 2015
+  },
+  {
+    "id": 489,
+    "name": "Manufacturing Digital",
+    "industry": "Solar Energy",
+    "location": "Noida, India",
+    "employees": 322,
+    "founded": 2022
+  },
+  {
+    "id": 490,
+    "name": "Fast Connect",
+    "industry": "Manufacturing",
+    "location": "Lucknow, India",
+    "employees": 718,
+    "founded": 2020
+  },
+  {
+    "id": 491,
+    "name": "CyberSpace",
+    "industry": "5G Technology",
+    "location": "Chandigarh, India",
+    "employees": 246,
+    "founded": 2024
+  },
+  {
+    "id": 492,
+    "name": "Infinite Music",
+    "industry": "Solar Energy",
+    "location": "Visakhapatnam, India",
+    "employees": 89,
+    "founded": 2013
+  },
+  {
+    "id": 493,
+    "name": "WebPath",
+    "industry": "PropTech",
+    "location": "Nagpur, India",
+    "employees": 1599,
+    "founded": 2023
+  },
+  {
+    "id": 494,
+    "name": "PeakPoint",
+    "industry": "Recycling",
+    "location": "Kochi, India",
+    "employees": 943,
+    "founded": 2013
+  },
+  {
+    "id": 495,
+    "name": "E-commerce Analytics",
+    "industry": "5G Technology",
+    "location": "Visakhapatnam, India",
+    "employees": 1643,
+    "founded": 2017
+  },
+  {
+    "id": 496,
+    "name": "Swift Dynamics",
+    "industry": "Cybersecurity",
+    "location": "Guwahati, India",
+    "employees": 816,
+    "founded": 2005
+  },
+  {
+    "id": 497,
+    "name": "AgriTech Digital",
+    "industry": "Streaming",
+    "location": "Chandigarh, India",
+    "employees": 461,
+    "founded": 2010
+  },
+  {
+    "id": 498,
+    "name": "CoreFoundation",
+    "industry": "Software",
+    "location": "Mangaluru, India",
+    "employees": 2090,
+    "founded": 2015
+  },
+  {
+    "id": 499,
+    "name": "Quick Zone",
+    "industry": "Water Technology",
+    "location": "Hyderabad, India",
+    "employees": 2121,
+    "founded": 2012
+  },
+  {
+    "id": 500,
+    "name": "Aviation Foundation",
+    "industry": "Marketing Tech",
+    "location": "Surat, India",
+    "employees": 454,
+    "founded": 2021
+  }
+]
